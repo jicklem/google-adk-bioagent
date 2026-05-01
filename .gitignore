@@ -1,0 +1,39 @@
+# --------------------
+# Python / venv
+# --------------------
+venv/
+.venv/
+ENV/
+env/
+__pycache__/
+*.py[cod]
+pyvenv.cfg
+
+# --------------------
+# Environment variables
+# --------------------
+.env
+.env.*
+
+# --------------------
+# Project-specific ignores
+# --------------------
+notebooks/
+data/
+
+# --------------------
+# VS Code
+# --------------------
+.vscode/
+
+# --------------------
+# OS noise
+# --------------------
+.DS_Store
+Thumbs.db
+
+
+# --------------------
+# Jupyter
+# --------------------
+.ipynb_checkpoints/
